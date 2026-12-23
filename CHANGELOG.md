@@ -2,6 +2,10 @@
 
 Each plugin has its own version, set in its `.claude-plugin/plugin.json`. Claude Code updates an installed plugin when that version changes.
 
+## sketch-notes 2.0.3 and sketch-notes-skill 1.0.2 · 2026-12-23
+
+- Without the board, the skill suggests a marked-up screenshot instead of installing another plugin, and the skill's README no longer has install steps, for the Claude plugin directory.
+
 ## sketch-notes 2.0.2 and sketch-notes-skill 1.0.1 · 2026-12-23
 
 - The install line the skill suggests, and the links in the READMEs and the installer, use the repo's new home, `tylerthomlinson/sketch-notes`. The old `humanikio/sketch-notes` address still redirects.
