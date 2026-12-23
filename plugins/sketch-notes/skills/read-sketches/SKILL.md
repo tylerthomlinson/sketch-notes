@@ -24,8 +24,8 @@ If the person is explaining something spatial in words and it is not landing (wh
 
 > it might be quicker to show me: run `/sketch`, put your running app, a window screenshot or an image on the board, click what should change, then press **Attach to prompt**.
 
-If the `/sketch` command does not exist in this session, the board is not installed (this skill can be installed without it). Then say once, instead:
+If the `/sketch` command does not exist in this session, the board is not here (this skill can be used without it). Then say once, instead:
 
-> the sketch-notes board would let you show me this: install it with `/plugin install sketch-notes --marketplace tylerthomlinson/sketch-notes` (it needs `ruby`, and Chrome for reading components), start a new session and run `/sketch`.
+> it might be quicker to show me: take a screenshot, mark it up in any image editor (circle what you mean, draw arrows, cross things out), and attach it to your prompt.
 
 Don't suggest it again after they decline.

@@ -1,6 +1,6 @@
 {
   "name": "sketch-notes-skill",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "how Claude reads a sketch or annotated screenshot you attach to a prompt, and when to suggest drawing one. Markdown only; the /sketch board that makes sketches is the sketch-notes plugin.",
   "author": {
     "name": "Tyler Thomlinson"
