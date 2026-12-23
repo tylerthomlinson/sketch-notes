@@ -2,6 +2,10 @@
 
 Each plugin has its own version, set in its `.claude-plugin/plugin.json`. Claude Code updates an installed plugin when that version changes.
 
+## sketch-notes 2.0.5 and sketch-notes-skill 1.0.4 · 2026-12-23
+
+- The skill names no image files, for the Claude plugin directory.
+
 ## sketch-notes 2.0.4 and sketch-notes-skill 1.0.3 · 2026-12-23
 
 - The skill knows a sketch by its file name instead of the folder path, for the Claude plugin directory.

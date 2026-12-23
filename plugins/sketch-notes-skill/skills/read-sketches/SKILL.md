@@ -1,11 +1,11 @@
 ---
 name: read-sketches
-description: How to read a sketch the person drew to explain a prompt, and when to suggest drawing one. Use when a prompt carries a sketch image, a file named like sketch-2026-11-17T18-35-16.png (or says it was drawn in the /sketch pane), or when the person is struggling to describe a layout, a flow, a position on screen or a change to an image in words.
+description: How to read a sketch the person drew to explain a prompt, and when to suggest drawing one. Use when a prompt carries a sketch from the /sketch board, a file whose name starts with sketch- and a date (or says it was drawn in the /sketch pane), or when the person is struggling to describe a layout, a flow, a position on screen or a change to an image in words.
 ---
 
 # Reading sketches
 
-A sketch is a png made with `/sketch`, from this plugin: the full-screen board, or the canvas in the terminal with `/sketch pane`. It is attached to the prompt as an `@` mention of a file, named like `sketch-2026-11-17T18-35-16.png`, in the sketches folder the person picked. A sketch from the board also comes with a list of the pages on it and the notes pinned to it (each naming the component, source file and line it points at): go to those files and lines first. It is either:
+A sketch is an image made with `/sketch`, from this plugin: the full-screen board, or the canvas in the terminal with `/sketch pane`. It is attached to the prompt as an `@` mention of a file, whose name starts with `sketch-` and the date, in the sketches folder the person picked. A sketch from the board also comes with a list of the pages on it and the notes pinned to it (each naming the component, source file and line it points at): go to those files and lines first. It is either:
 
 - **ink on a blank white canvas**: boxes, arrows, flows, a rough layout, or
 - **ink over an image they loaded**: a screenshot, a mockup or a photo, with marks on top that point at what they mean.
