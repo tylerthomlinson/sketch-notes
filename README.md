@@ -58,13 +58,13 @@ The board runs programs on your Mac (`ruby`, Chrome, `lsof`; see [Privacy and se
 ### Quick install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/humanikio/sketch-notes/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/tylerthomlinson/sketch-notes/main/install.sh | sh
 ```
 
 It checks for Claude Code, `ruby` and a Chromium browser, then installs `sketch-notes` for your user, or updates it if it is there (and removes `sketch-notes-skill` or the old `sketch-notes-pane` if it finds them). All it runs is `claude plugin` commands, plus one settings change with `--auto-update` (see [Updating](#updating)); [read it](install.sh) before you pipe it into `sh`. Options go after `sh -s --`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/humanikio/sketch-notes/main/install.sh | sh -s -- --scope project
+curl -fsSL https://raw.githubusercontent.com/tylerthomlinson/sketch-notes/main/install.sh | sh -s -- --scope project
 ```
 
 ### In Claude Code
@@ -72,7 +72,7 @@ curl -fsSL https://raw.githubusercontent.com/humanikio/sketch-notes/main/install
 At the prompt of a Claude Code session:
 
 ```
-/plugin install sketch-notes --marketplace humanikio/sketch-notes
+/plugin install sketch-notes --marketplace tylerthomlinson/sketch-notes
 ```
 
 Answer `y` to add the marketplace, then pick a scope. For the skill alone, use `sketch-notes-skill` in place of `sketch-notes`.
@@ -80,7 +80,7 @@ Answer `y` to add the marketplace, then pick a scope. For the skill alone, use `
 ### From a shell
 
 ```sh
-claude plugin install sketch-notes --marketplace humanikio/sketch-notes
+claude plugin install sketch-notes --marketplace tylerthomlinson/sketch-notes
 ```
 
 ## Usage
@@ -119,7 +119,7 @@ Claude Code updates plugins by their version number, and it keeps marketplaces o
 **Turn on auto-update (recommended).** In Claude Code: `/plugin` › **Marketplaces** › **sketch-notes** › **Enable auto-update**. Or let the installer do it:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/humanikio/sketch-notes/main/install.sh | sh -s -- --auto-update
+curl -fsSL https://raw.githubusercontent.com/tylerthomlinson/sketch-notes/main/install.sh | sh -s -- --auto-update
 ```
 
 That sets `"autoUpdate": true` on the `sketch-notes` entry under `extraKnownMarketplaces` in `~/.claude/settings.json`, after saving a backup beside it. From then on, a few minutes into a session Claude Code checks this repo, installs a new version in the background and says *Plugin updated · Run /reload-plugins to apply*; otherwise it loads on your next launch.
@@ -138,7 +138,7 @@ then restart Claude Code (or `/reload-plugins`).
 ## Uninstalling
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/humanikio/sketch-notes/main/install.sh | sh -s -- --uninstall
+curl -fsSL https://raw.githubusercontent.com/tylerthomlinson/sketch-notes/main/install.sh | sh -s -- --uninstall
 ```
 
 or `claude plugin uninstall sketch-notes@sketch-notes` (and `sketch-notes-skill`, if you have it). Your sketches stay in `~/.claude/sketches`, and the board's browser profile in `~/.claude/sketch-notes`: delete those folders to remove them too.

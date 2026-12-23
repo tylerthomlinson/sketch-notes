@@ -7,7 +7,7 @@
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install sketch-notes --marketplace humanikio/sketch-notes
+/plugin install sketch-notes --marketplace tylerthomlinson/sketch-notes
 ```
 
 Answer `y` to add the marketplace if asked, then pick a scope.
