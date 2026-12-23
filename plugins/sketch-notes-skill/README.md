@@ -1,6 +1,6 @@
 # sketch-notes-skill
 
-The skill from [sketch-notes](https://github.com/humanikio/sketch-notes), on its own. It tells Claude how to read a sketch you attach to a prompt (ink on a blank canvas, marks over a screenshot, or a board with notes pinned to components) and when to suggest drawing one instead of describing something spatial in words.
+The skill from [sketch-notes](https://github.com/tylerthomlinson/sketch-notes), on its own. It tells Claude how to read a sketch you attach to a prompt (ink on a blank canvas, marks over a screenshot, or a board with notes pinned to components) and when to suggest drawing one instead of describing something spatial in words.
 
 It is Markdown only: no hooks, no scripts, nothing runs. It does not make sketches. That is the `/sketch` board, in the `sketch-notes` plugin.
 
@@ -18,7 +18,7 @@ You never need both. If you install `sketch-notes`, uninstall this one.
 From the Claude plugin directory, or at the prompt of a Claude Code session:
 
 ```
-/plugin install sketch-notes-skill --marketplace humanikio/sketch-notes
+/plugin install sketch-notes-skill --marketplace tylerthomlinson/sketch-notes
 ```
 
 ## Get the board
@@ -27,10 +27,10 @@ The board needs `ruby` on your PATH (macOS ships one), and Google Chrome, Brave,
 
 ```
 /plugin uninstall sketch-notes-skill
-/plugin install sketch-notes --marketplace humanikio/sketch-notes
+/plugin install sketch-notes --marketplace tylerthomlinson/sketch-notes
 ```
 
-Then start a new session and run `/sketch`. The [sketch-notes README](https://github.com/humanikio/sketch-notes#readme) covers setup, what the board runs, and what it reads.
+Then start a new session and run `/sketch`. The [sketch-notes README](https://github.com/tylerthomlinson/sketch-notes#readme) covers setup, what the board runs, and what it reads.
 
 ## What it does
 

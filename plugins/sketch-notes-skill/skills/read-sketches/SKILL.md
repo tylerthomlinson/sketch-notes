@@ -26,6 +26,6 @@ If the person is explaining something spatial in words and it is not landing (wh
 
 If the `/sketch` command does not exist in this session, the board is not installed (this skill can be installed without it). Then say once, instead:
 
-> the sketch-notes board would let you show me this: install it with `/plugin install sketch-notes --marketplace humanikio/sketch-notes` (it needs `ruby`, and Chrome for reading components), start a new session and run `/sketch`.
+> the sketch-notes board would let you show me this: install it with `/plugin install sketch-notes --marketplace tylerthomlinson/sketch-notes` (it needs `ruby`, and Chrome for reading components), start a new session and run `/sketch`.
 
 Don't suggest it again after they decline.

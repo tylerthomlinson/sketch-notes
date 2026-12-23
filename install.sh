@@ -1,9 +1,9 @@
 #!/bin/sh
-# sketch-notes installer: adds the humanikio/sketch-notes marketplace to Claude Code and installs
+# sketch-notes installer: adds the tylerthomlinson/sketch-notes marketplace to Claude Code and installs
 # sketch-notes: the /sketch board and the skill that reads it. Running it again updates it.
 #
-#   curl -fsSL https://raw.githubusercontent.com/humanikio/sketch-notes/main/install.sh | sh
-#   curl -fsSL https://raw.githubusercontent.com/humanikio/sketch-notes/main/install.sh | sh -s -- --uninstall
+#   curl -fsSL https://raw.githubusercontent.com/tylerthomlinson/sketch-notes/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/tylerthomlinson/sketch-notes/main/install.sh | sh -s -- --uninstall
 #
 # options:
 #   --scope SCOPE       user (default), project or local
@@ -15,7 +15,7 @@
 # all it runs is the `claude plugin` commands below; read them before you pipe this into sh.
 set -eu
 
-MARKETPLACE="humanikio/sketch-notes"
+MARKETPLACE="tylerthomlinson/sketch-notes"
 NAME="sketch-notes"
 SCOPE="user"
 UNINSTALL=0
